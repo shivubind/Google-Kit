@@ -1,0 +1,12 @@
+.env
+agent_state.json
+prefs.json
+memories.json
+daily_log.txt
+heartbeat_state.json
+heartbeat_pending.json
+.adk/
+__pycache__/
+*.pyc
+.venv/
+venv/
